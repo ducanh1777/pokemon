@@ -1,0 +1,22 @@
+h1 {
+  text-align: center; /*căn giữa thẻ chứa nó*/
+}
+
+#container {
+  display: flex; /* xoay ngang */
+  justify-content: center; /*căn giữa theo chiều ngang*/
+  align-items: center; /*căn giữa theo chiều dọc*/
+  flex-wrap: wrap; /* loại bỏ thanh kéo theo chiều ngang, xuống dòng */
+}
+
+div {
+  width: 100px;
+  height: 100px;
+  background-color: aqua;
+  margin: 2px;
+  display: flex;
+  flex-flow: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
